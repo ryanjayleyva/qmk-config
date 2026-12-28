@@ -10,7 +10,7 @@ Use `crkbd/rev1` with `converter: rp2040_ce`.
 
 ## Layers
 
-![Fifi Chocofi keymap: BASE, SYM, NUM and MED layers](keymap.svg)
+<img src="keymap.svg" alt="Fifi Chocofi keymap: BASE, SYM, NUM and MED layers" width="100%">  
 
 Configure four layers with a 3x5_3 split layout. Map Colemak-DH on the base layer
 with mirrored homerow mod taps.
